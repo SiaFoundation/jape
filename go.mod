@@ -1,4 +1,4 @@
-module go.sia.tech/jape // v0.14.4
+module go.sia.tech/jape // v0.14.5
 
 go 1.26.0
 
