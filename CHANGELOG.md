@@ -1,3 +1,9 @@
+## 0.14.6 (2026-12-21)
+
+### Fixes
+
+- Update `github.com/klauspost/compress` to v1.21.0
+
 ## 0.14.5 (2026-12-11)
 
 ### Fixes
